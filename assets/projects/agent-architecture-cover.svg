@@ -1,0 +1,47 @@
+<svg viewBox="0 0 640 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F1B33"/>
+      <stop offset="55%" stop-color="#132B54"/>
+      <stop offset="100%" stop-color="#1E3A6E"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#grid)"/>
+  <circle cx="560" cy="40" r="220" fill="url(#glow)"/>
+
+  <g transform="translate(420,46)" opacity="0.9">
+    <line x1="0" y1="0" x2="52" y2="30" stroke="#60A5FA" stroke-width="1.6" stroke-opacity="0.55"/>
+    <line x1="52" y1="30" x2="104" y2="0" stroke="#60A5FA" stroke-width="1.6" stroke-opacity="0.55"/>
+    <circle cx="0" cy="0" r="7" fill="#3B82F6"/>
+    <circle cx="52" cy="30" r="9" fill="#60A5FA"/>
+    <circle cx="104" cy="0" r="7" fill="#3B82F6"/>
+  </g>
+
+  <text x="44" y="54" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600" letter-spacing="2.5" fill="#93C5FD">SYSTEMS DESIGN</text>
+
+  <text font-family="Inter, Arial, sans-serif" font-weight="700" font-size="34" fill="#F8FAFC">
+      <tspan x="44" dy="0">AI Agent Architecture</tspan>
+      <tspan x="44" dy="42">&amp; Workflow Design</tspan>
+  </text>
+
+  <g transform="translate(44,320)">
+    <rect x="0" y="0" width="57" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.07" stroke="#3B82F6" stroke-opacity="0.4"/>
+    <text x="29" y="17" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#BFDBFE">OpenAI</text>
+    <rect x="67.2" y="0" width="57" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.07" stroke="#3B82F6" stroke-opacity="0.4"/>
+    <text x="96" y="17" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#BFDBFE">Claude</text>
+    <rect x="134.4" y="0" width="57" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.07" stroke="#3B82F6" stroke-opacity="0.4"/>
+    <text x="163" y="17" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#BFDBFE">Gemini</text>
+    <rect x="201.60000000000002" y="0" width="36" height="26" rx="13" fill="#FFFFFF" fill-opacity="0.07" stroke="#3B82F6" stroke-opacity="0.4"/>
+    <text x="219" y="17" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="#BFDBFE">n8n</text>
+  </g>
+
+  <text x="44" y="374" font-family="JetBrains Mono, monospace" font-size="11" letter-spacing="1.5" fill="#5B7FB5">AHMED REDA — AUTOMATION SYSTEM</text>
+</svg>
